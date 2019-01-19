@@ -4,4 +4,4 @@
 | [omniauth-slack](https://rubygems.org/gems/omniauth-slack) | [kmrshntr/omniauth-slack](https://github.com/kmrshntr/omniauth-slack) |
 | [omniauth-line](https://rubygems.org/gems/omniauth-line) | [kazasiki/omniauth-line](https://github.com/kazasiki/omniauth-line) |
 | [omniauth-wechat](https://rubygems.org/gems/omniauth-wechat) | [victorgong/omniauth-wechat](https://github.com/victorgong/omniauth-wechat) |
-| [omniauth-telegram](https://rubygems.org/gems/omniauth-telegram) | |
+| [omniauth-telegram](https://rubygems.org/gems/omniauth-telegram) | [yurijmi/omniauth-telegram](https://github.com/yurijmi/omniauth-telegram) |
