@@ -1,5 +1,6 @@
 | RubyGems | Repository |
 |----------|------------|
+| [omniauth](https://rubygems.org/gems/omniauth/versions/1.6.1) | [omniauth/omniauth](https://github.com/omniauth/omniauth) |
 | [omniauth-slack](https://rubygems.org/gems/omniauth-slack) | [kmrshntr/omniauth-slack](https://github.com/kmrshntr/omniauth-slack) |
 | [omniauth-line](https://rubygems.org/gems/omniauth-line) | |
 | [omniauth-wechat](https://rubygems.org/gems/omniauth-wechat) | |
